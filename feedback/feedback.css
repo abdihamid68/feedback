@@ -1,0 +1,115 @@
+/* feedbac.css */
+body{
+    background-color: #111;
+}
+/* General container */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #000;
+  color: #FFD700; /* Yellow */
+  padding: 30px;
+  border-radius: 50px;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+  font-family: Arial, sans-serif;
+  border-color: #FFD700;
+  border: 1px, solid, yellow;
+}
+
+/* Heading */
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #FFD700;
+}
+
+/* Input fields */
+input[type="number"],
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #FFD700;
+  border-radius: 5px;
+  background: #111;
+  color: #FFD700;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #fff;
+}
+
+/* Stars */
+.stars {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+.stars span {
+  font-size: 30px;
+  cursor: pointer;
+  color: #444;
+  transition: color 0.3s;
+}
+.stars span.active {
+  color: #FFD700;
+}
+
+/* Character counter */
+#charCount {
+  text-align: right;
+  font-size: 12px;
+  color: yellow;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #FFD700;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+button:hover {
+  background: greenyellow;
+  transform: scale(1.05);
+}
+
+/* Success & Error messages */
+.success {
+  color: #00ff00;
+  text-align: center;
+  margin-top: 10px;
+}
+.error {
+  color: #ff4444;
+  text-align: center;
+  margin-top: 10px;
+}
+input[type="date"],
+input[type="time"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #FFD700;
+  border-radius: 5px;
+  background: #111;
+  color: #FFD700;
+  font-size: 14px;
+}
+input[type="date"]:focus,
+input[type="time"]:focus {
+  outline: none;
+  border-color: #fff;
+  background: #444;
+  
+}
